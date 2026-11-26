@@ -1,0 +1,23 @@
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Dépendances
+node_modules/
+vendor/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Fichiers temporaires
+tmp/
+temp/
+
+# Fichiers de compilation
+dist/
+build/
+coverage/
